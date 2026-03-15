@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__filesystem__directory_tree",
+      "Bash(npm create:*)",
+      "Read(//Users/pablo/.nvm/versions/**)",
+      "Read(//Users/pablo/.volta/**)",
+      "Bash(command -v node npm bun)",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Bash(/opt/homebrew/bin/npm --version)",
+      "Bash(export NVM_DIR=\"$HOME/.nvm\")",
+      "Bash(source \"$NVM_DIR/nvm.sh\")",
+      "Bash(npm --version)",
+      "Bash(source ~/.nvm/nvm.sh)",
+      "Bash(/Users/pablo/.nvm/versions/node/v24.11.1/bin/npx create-vite@latest . --template react-ts)",
+      "Bash(/Users/pablo/.nvm/versions/node/v24.11.1/bin/npm install:*)",
+      "Bash(/usr/bin/arch)",
+      "Bash(arch -x86_64 /Users/pablo/.nvm/versions/node/v24.11.1/bin/node --version)",
+      "Bash(/Users/pablo/.nvm/versions/node/v24.11.1/bin/node --version)",
+      "Bash(arch -x86_64 /Users/pablo/.nvm/versions/node/v24.11.1/bin/npm install)",
+      "Bash(arch -x86_64 /Users/pablo/.nvm/versions/node/v24.11.1/bin/npm --version)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

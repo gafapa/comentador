@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "comenta",
+      "runtimeExecutable": "/Users/pablo/.nvm/versions/node/v24.11.1/bin/node",
+      "runtimeArgs": ["/Users/pablo/VisualStudio/comenta/node_modules/.bin/vite"],
+      "port": 5173,
+      "env": {
+        "PATH": "/Users/pablo/.nvm/versions/node/v24.11.1/bin:/usr/bin:/bin"
+      }
+    }
+  ]
+}
